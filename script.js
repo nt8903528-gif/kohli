@@ -69,12 +69,16 @@
 
   sendEvent("page_view");
 
-  joinButton.addEventListener("click", () => {
-    // This records a button click, NOT a verified Telegram channel membership.
-    sendEvent("subscribe_click", { destination: "telegram_channel" });
+  
+joinButton.addEventListener("click", () => {
+    sendEvent("subscribe_click", {
+      destination: "telegram_channel"
+    });
+
     if (typeof window.fbq === "function") {
-      window.fbq("track", "Subscribe");
+      window.fbq("trackCustom", "TelegramClick");
     }
+
     status.textContent = "Opening Telegram…";
   });
 })();
