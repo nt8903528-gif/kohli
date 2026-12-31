@@ -7,7 +7,7 @@ window.APP_CONFIG = {
   channelUrl: "https://t.me/your_channel",
 
   // Replace with your deployed Cloudflare Worker URL.
-  workerUrl: "https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev",
+  workerUrl: "https://kohli-smart-tracking.nt8903528.workers.dev",
 
   // Meta Pixel ID is public and may be placed here. Leave blank to disable Pixel.
   metaPixelId: "YOUR_META_PIXEL_ID"
